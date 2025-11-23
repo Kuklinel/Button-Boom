@@ -1,0 +1,21 @@
+button {
+    width: 200px;
+    height: 50px;
+    background-color: aqua;
+    border: solid;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;  
+ } 
+. menu ul{   
+    cursor: pointer;    
+  }
+.title::before{
+  content: '▶' ;
+  font-size: 80%;
+  color: green;  
+}
+title. open::before{
+  content: '▼';
+  color: green; 
+}
